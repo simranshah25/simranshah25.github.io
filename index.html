@@ -5,55 +5,61 @@
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
 
-  <title>Simran Keswani</title>
-  <meta content="" name="description">
-  <meta content="" name="keywords">
-<link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
-  <!-- Favicons -->
+  <title>Simran Shah | Mid-Level Data Engineer</title>
+  <meta content="Mid-Level Data Engineer at Net Zero Insights. Python, Azure SQL Server, PostgreSQL, CDC, ETL pipelines, AWS EC2/ECS." name="description">
+  <meta content="Simran Shah, Data Engineer, PostgreSQL, Azure, CDC, ETL, Net Zero Insights" name="keywords">
+  <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.8.1/css/all.css" integrity="sha384-50oBUHEmvpQ+1lW4y57PTFmhCaXp0ML5d60M1M7uH2+nqUivzIebhndOJK28anvf" crossorigin="anonymous">
   <link href="assets/img/Simran.png" rel="icon">
   <link href="assets/img/Simran.png" rel="apple-touch-icon">
 
-  <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i" rel="stylesheet">
 
-  <!-- Vendor CSS Files -->
   <link href="assets/vendor/aos/aos.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
   <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
   <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
   <link href="assets/css/style.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: iPortfolio - v3.1.0
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
+  <style>
+    .project-card {
+      background: #fff;
+      border: 1px solid #e9ecef;
+      border-radius: 8px;
+      padding: 1.25rem 1.35rem;
+      height: 100%;
+      box-shadow: 0 2px 12px rgba(0,0,0,.04);
+    }
+    .project-card h4 { font-size: 1.05rem; margin-bottom: .35rem; color: #173b6c; }
+    .project-card .meta { color: #149ddd; font-size: .85rem; margin-bottom: .75rem; }
+    .project-card ul { padding-left: 1.1rem; margin-bottom: 0; }
+    .project-card li { font-size: .92rem; margin-bottom: .35rem; }
+    .skill-tags span {
+      display: inline-block;
+      background: #eef7fc;
+      color: #173b6c;
+      border-radius: 4px;
+      padding: .25rem .55rem;
+      margin: 0 .35rem .45rem 0;
+      font-size: .82rem;
+    }
+  </style>
 </head>
 
 <body>
 
-  <!-- ======= Mobile nav toggle button ======= -->
   <i class="bi bi-list mobile-nav-toggle d-xl-none"></i>
 
-  <!-- ======= Header ======= -->
   <header id="header">
     <div class="d-flex flex-column">
 
       <div class="profile">
-        <img src="assets/img/Simran.png" alt="" class="img-fluid rounded-circle">
-        <h1 class="text-light"><a href="index.html">Simran Keswani</a></h1>
+        <img src="assets/img/Simran.png" alt="Simran Shah" class="img-fluid rounded-circle">
+        <h1 class="text-light"><a href="index.html">Simran Shah</a></h1>
         <div class="social-links mt-3 text-center">
-          <a href="https://twitter.com/SimranKeswani8" class="twitter"><i class="bx bxl-twitter"></i></a>
-	   <a href="https://www.hackerrank.com/Simran_Keswani" class="twitter"><i class="fab fa-hackerrank"></i></a>
-          <a href="https://www.facebook.com/simran.keswani.20" class="facebook"><i class="bx bxl-facebook"></i></a>
-          <a href="https://www.instagram.com/simo0o08/" class="instagram"><i class="bx bxl-instagram"></i></a>
-          <a href="https://github.com/Simo0o08" class="google-plus"><i class="bx bxl-github"></i></a>
-          <a href="https://www.linkedin.com/in/simran-keswani-1a937b168/" class="linkedin"><i class="bx bxl-linkedin"></i></a>
+          <a href="https://github.com/simranshah25" class="github" title="GitHub"><i class="bx bxl-github"></i></a>
+          <a href="https://www.linkedin.com/in/simran-shah-1a937b168/" class="linkedin" title="LinkedIn"><i class="bx bxl-linkedin"></i></a>
+          <a href="mailto:keswanisimran200897@gmail.com" class="envelope" title="Email"><i class="bx bx-envelope"></i></a>
         </div>
       </div>
 
@@ -61,665 +67,364 @@
         <ul>
           <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
           <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
-          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
+          <li><a href="#skills" class="nav-link scrollto"><i class="bx bx-server"></i> <span>Skills</span></a></li>
+          <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Experience</span></a></li>
           <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-book-content"></i> <span>Projects</span></a></li>
-<li><a href="#blogs" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Blogs</span></a></li>
           <li><a href="#contact" class="nav-link scrollto"><i class="bx bx-envelope"></i> <span>Contact</span></a></li>
-
         </ul>
-      </nav><!-- .nav-menu -->
+      </nav>
     </div>
-  </header><!-- End Header -->
+  </header>
 
-  <!-- ======= Hero Section ======= -->
   <section id="hero" class="d-flex flex-column justify-content-center align-items-center">
     <div class="hero-container" data-aos="fade-in">
-      <h1>Simran Keswani</h1>
-      <p>I'm <span class="typed" data-typed-items="Quantitative Developer, Designer, Full Stack Developer, Software Engineer, Web Developer"></span></p>
+      <h1>Simran Shah</h1>
+      <p>I'm a <span class="typed" data-typed-items="Mid-Level Data Engineer, Python Data Engineer, Platform Migration Engineer, ETL Pipeline Builder"></span></p>
     </div>
-  </section><!-- End Hero -->
+  </section>
 
   <main id="main">
 
-    <!-- ======= About Section ======= -->
     <section id="about" class="about">
       <div class="container">
 
         <div class="section-title">
           <h2>About</h2>
-          <p>I'm a curious programmer who looks at things through a different lens.I am looking forward to bringing this passion to a full time role.My goal is to learn new technologies and implement something which is useful for this technical world.</p>
+          <p>
+            Mid-Level Data Engineer at <strong>Net Zero Insights</strong> (Portugal), building and operating climate-tech data platforms —
+            company/investor pipelines, CDC-based SQL Server → PostgreSQL migration, Pathways analytics, Profile Export &amp; Taxonomy APIs,
+            and 80+ scheduled production routines on AWS EC2.
+          </p>
         </div>
 
         <div class="row">
           <div class="col-lg-4" data-aos="fade-right">
-            <img src="assets/img/guitarr.png" class="img-fluid" alt="">
+            <img src="assets/img/guitarr.png" class="img-fluid" alt="Simran Shah">
           </div>
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-            <h3>Full Stack Developer &amp; Web Developer.</h3>
+            <h3>Mid-Level Data Engineer | SDE-II</h3>
             <p class="fst-italic">
-              Web design and development skills using Java and python.
+              Focused on reliable ETL/ELT, dual-database cutovers, REST data services, and production automation for a climate-tech intelligence platform.
             </p>
             <div class="row">
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Birthday:</strong> <span>25th Aug 1997</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong><span><a href="https://simo0o08.github.io/" >simo0o08.github.io</a></span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>8103086200</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Ujjain , MP</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Role:</strong> <span>Mid-Level Data Engineer</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Company:</strong> <span>Net Zero Insights</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Phone:</strong> <span>+91 8103086200</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>City:</strong> <span>Indore, Madhya Pradesh</span></li>
                 </ul>
               </div>
               <div class="col-lg-6">
                 <ul>
-                  <li><i class="bi bi-chevron-right"></i> <strong>University:</strong> <span>Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore(M.P.)</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Tech. in Computer Science</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Email Id:</strong> <span>keswanisimran200897@gmail.com</span></li>
-                  <li><i class="bi bi-chevron-right"></i> <strong>Address:</strong> <span>72/2 Shubham Parisar</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Degree:</strong> <span>B.Tech. Computer Science (CGPA 9.752)</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Website:</strong> <span><a href="https://simranshah25.github.io/">simranshah25.github.io</a></span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>Email:</strong> <span>keswanisimran200897@gmail.com</span></li>
+                  <li><i class="bi bi-chevron-right"></i> <strong>LinkedIn:</strong> <span><a href="https://www.linkedin.com/in/simran-shah-1a937b168/" target="_blank" rel="noopener">simran-shah</a></span></li>
                 </ul>
               </div>
             </div>
-<br>
-            <p>
-              <i class="bi bi-chevron-right"></i>Develop highly interactive Front end / User Interfaces for your web, mobile & desktop applications.<br>
-<i class="bi bi-chevron-right"></i>Progressive and Dynamic Web Applications in normal using HTML/CSS/Bootstrap.
-
+            <p class="mt-3">
+              Day-to-day work spans Azure SQL Server and Azure PostgreSQL, Python automation on Ubuntu EC2 VMs, Google Sheets/Airtable analyst workflows,
+              and Flask/CherryPy services for profile export and taxonomy operations — with stage-first discipline for production cutovers.
             </p>
           </div>
         </div>
 
       </div>
-    </section><!-- End About Section -->
+    </section>
 
-    <!-- ======= Facts Section ======= -->
- <!--   <section id="facts" class="facts">
-      <div class="container">
-
-        <div class="section-title">
-          <h2>Facts</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row no-gutters">
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up">
-            <div class="count-box">
-              <i class="bi bi-emoji-smile"></i>
-              <span data-purecounter-start="0" data-purecounter-end="232" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Happy Clients</strong> consequuntur quae</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="100">
-            <div class="count-box">
-              <i class="bi bi-journal-richtext"></i>
-              <span data-purecounter-start="0" data-purecounter-end="521" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Projects</strong> adipisci atque cum quia aut</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="200">
-            <div class="count-box">
-              <i class="bi bi-headset"></i>
-              <span data-purecounter-start="0" data-purecounter-end="1453" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hours Of Support</strong> aut commodi quaerat</p>
-            </div>
-          </div>
-
-          <div class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch" data-aos="fade-up" data-aos-delay="300">
-            <div class="count-box">
-              <i class="bi bi-people"></i>
-              <span data-purecounter-start="0" data-purecounter-end="32" data-purecounter-duration="1" class="purecounter"></span>
-              <p><strong>Hard Workers</strong> rerum asperiores dolor</p>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section> -->
-<!-- End Facts Section -->
-
-    <!-- ======= Skills Section ======= -->
     <section id="skills" class="skills section-bg">
       <div class="container">
 
         <div class="section-title">
           <h2>Skills</h2>
-          <p>Learn Today And Lead Tomorrow.</p>
+          <p>Core stack used across Net Zero Insights and earlier Quantile Analytics work.</p>
         </div>
 
-        <div class="row skills-content">
-
-          <div class="col-lg-6" data-aos="fade-up">
-
-            <div class="progress">
-              <span class="skill">HTML/CSS/JavaScript/Bootstrap <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+        <div class="row" data-aos="fade-up">
+          <div class="col-lg-6">
+            <h4 class="mb-3">Languages &amp; Data</h4>
+            <div class="skill-tags mb-4">
+              <span>Python</span><span>SQL (T-SQL)</span><span>PostgreSQL</span><span>PySpark</span><span>pandas</span>
+              <span>SQLAlchemy</span><span>pyodbc</span><span>psycopg2</span>
             </div>
-
-            
-
-            
-<div class="progress">
-              <span class="skill">Python <i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+            <h4 class="mb-3">Platforms &amp; Databases</h4>
+            <div class="skill-tags mb-4">
+              <span>Azure SQL Server</span><span>Azure PostgreSQL</span><span>Databricks</span><span>Apache Spark</span>
+              <span>Azure Data Factory</span><span>MySQL / MSSQL</span><span>CDC / Migration</span>
             </div>
-
-<div class="progress">
-              <span class="skill">JAVA <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-
-
-<div class="progress">
-              <span class="skill">Database<i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
-            </div>
-
-
-
           </div>
-
-          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="col-lg-6">
+            <h4 class="mb-3">Cloud, APIs &amp; Tools</h4>
+            <div class="skill-tags mb-4">
+              <span>AWS EC2</span><span>AWS ECS</span><span>Linux / cron</span><span>Azure Blob</span>
+              <span>Flask</span><span>CherryPy</span><span>REST APIs</span><span>Google Sheets API</span>
+              <span>Airtable</span><span>Apollo</span><span>Apify</span><span>Bitbucket / Git</span>
+              <span>Azure Data Studio</span><span>JIRA</span>
+            </div>
 
             <div class="progress">
-              <span class="skill">C/C++ <i class="val">80%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+              <span class="skill">Python / ETL Pipelines <i class="val">90%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div>
             </div>
-	
             <div class="progress">
-              <span class="skill">WordPress/CMS/Adobe <i class="val">90%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+              <span class="skill">SQL Server &amp; PostgreSQL <i class="val">90%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div></div>
             </div>
-
-            
-<div class="progress">
-              <span class="skill">Data Structures<i class="val">85%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+            <div class="progress">
+              <span class="skill">CDC / Platform Migration <i class="val">85%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div>
             </div>
-<div class="progress">
-              <span class="skill">AJAX / JQuery<i class="val">65%</i></span>
-              <div class="progress-bar-wrap">
-                <div class="progress-bar" role="progressbar" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100"></div>
-              </div>
+            <div class="progress">
+              <span class="skill">APIs (Flask / CherryPy) <i class="val">85%</i></span>
+              <div class="progress-bar-wrap"><div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div></div>
             </div>
-
-
           </div>
-
         </div>
 
       </div>
-    </section><!-- End Skills Section -->
+    </section>
 
-    <!-- ======= Resume Section ======= -->
     <section id="resume" class="resume">
       <div class="container">
 
         <div class="section-title">
-          <h2>Resume</h2>
-          <p>“Seeking a prolific position in an organization where I can display my technical skills to contribute for the growth of the organization while I fulfill my career objectives and widen my knowledge in this rapid changing field.”</p>
+          <h2>Experience</h2>
+          <p>
+            Building production data systems for climate-tech intelligence — from ingestion and enrichment through aggregation,
+            APIs, and SQL Server → PostgreSQL platform migration.
+          </p>
         </div>
 
         <div class="row" id="resum">
           <div class="col-lg-6" data-aos="fade-up">
-            <h3 class="resume-title">Experiences</h3>
-       
+            <h3 class="resume-title">Professional Experience</h3>
 
-
-<div class="resume-item">
-<h4>FRONT-END DEVELOPER</h4>
-<h5>July 2020 – Aug 2020</h5>
-              <p><em>Digital Projekt - intern</em></p>
+            <div class="resume-item">
+              <h4>Mid-Level Data Engineer</h4>
+              <h5>Oct 2023 — Present</h5>
+              <p><em>Net Zero Insights — Portugal</em></p>
               <ul>
-                <li>Worked on ReactJs and many projects on ReactJs. Learned Team Work and familiar with platform on which actually companies are working.</li>
+                <li>Led migration of production data workloads from Azure SQL Server to Azure PostgreSQL, including CDC sync, schema/query rewrites, stage validation, and cron cutovers across AWS EC2 Ubuntu VMs.</li>
+                <li>Owned and maintained 80+ Python scheduled routines and pipelines for company/investor acquisition, aggregation, commercial &amp; infrastructure deal processing, data quality checks, and daily operational recaps.</li>
+                <li>Built ETL/ELT pipelines that ingest and enrich climate-tech company and investor data from web sources and third-party APIs (LinkedIn, Apollo, PitchBook, Apify) into SQL Server and PostgreSQL.</li>
+                <li>Designed REST services (Flask/CherryPy) for Profile Export (company/investor PDF/DOCX) and Taxonomy APIs, hosted on AWS ECS and backed by SQL Server and PostgreSQL.</li>
+                <li>Implemented climate-impact / carbon-related scoring inputs using stage, taxonomy/tags, geography, and emissions-related factors.</li>
+                <li>Automated analyst workflows via Google Sheets and Airtable syncs with sanity checks, location/HQ enrichment, and production failure alerting.</li>
+                <li>Partnered with DataDev on dual-database cutovers (CDC enable/disable, sequence fixes, prod vs stage parity) to ready PostgreSQL as the system of record.</li>
               </ul>
             </div>
 
-
-<div class="resume-item">
-<h4>Data Science using python</h4>
-<h5>July 2020 – Aug 2020</h5>
-              <p><em>WebTek Labs Pvt. Ltd. - intern</em></p>
+            <div class="resume-item">
+              <h4>Data Engineer | Quantitative Developer</h4>
+              <h5>July 2021 — Sept 2023</h5>
+              <p><em>Quantile Analytics Pvt. Ltd. — Indore, M.P.</em></p>
               <ul>
-                <li>Learned Data Analytics, Data Prediction and Data Visualization.</li>
+                <li>Built ETL/ELT pipelines to automate loading of vendor data for clients and business users.</li>
+                <li>Implemented data transformations with Databricks Notebooks and Python, reducing data processing time by ~30%.</li>
+                <li>Migrated services, data repositories, and scheduled tasks from Rackspace Linux to Azure with 100% operational continuity.</li>
+                <li>Developed data pipelines with Databricks and Apache Spark; orchestrated workflows with Azure Data Factory.</li>
               </ul>
             </div>
 
-<div class="resume-item">
- <h4>CODER NINJA</h4>
-<h5>Dec 2020 – Feb 2021</h5>
-              <p><em>Prepinsta Technologies Pvt. Ltd. - intern</em></p>
+            <div class="resume-item">
+              <h4>Quantitative Developer Trainee</h4>
+              <h5>Feb 2021 — April 2021</h5>
+              <p><em>Quantile Analytics Pvt. Ltd. — Indore, M.P.</em></p>
               <ul>
-                <li>Worked on official website of prepinsta as a front-end developer. Worked on WordPress and Elementor. </li>
+                <li>Implemented features across team projects including TmUtils, DAPI, and volume prediction.</li>
               </ul>
-           
-</div>
-     <div class="resume-item">
-              <h4>QUANTITATIVE DEVELOPER TRAINEE</h4>
-<h5>Feb 2021 - Present</h5>
-              <p><em>Quantile Analytics Pvt. Ltd.</em></p>
-              <ul>
-                <li>Develops financial modeling solutions to quantitative finance and quantitative trading industry.</li>
-              </ul>
-
-</div>
-
-
-
-
-
-            <h3 class="resume-title">Education</h3>
-            
-          
-
-<div class="resume-item">
-              <h4>Higher Secondary Education</h4>
-              <h5>2016 - 2017</h5>
-              <p><em>Ujjain Public School,Ujjain(M.P.) </em></p>
-              <p> Percentage - 90.80% <br> Awarded for the Best Student of the Year and also ranked as meritorious student of MP.</p>
-            </div>
-  <div class="resume-item">
-              <h4>Bachelor of Technology in Computer Science</h4>
-              <h5>2017 - 2021</h5>
-              <p><em>Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore(M.P.) </em></p>
-              <p> CGPA - 9.752 <br> Learned courses about Software Engineering, Web Development, Operating System, Data Structures, Database Management System</p>
             </div>
 
-
+            <div class="resume-item">
+              <h4>Front-end Developer — Coder Ninja Intern</h4>
+              <h5>Nov 2020 — Feb 2021</h5>
+              <p><em>Prepinsta Technologies Pvt. Ltd.</em></p>
+              <ul>
+                <li>Built technical pages with quizzes and coding content for the Prepinsta website using WordPress and Elementor.</li>
+              </ul>
+            </div>
 
           </div>
+
           <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-            <h3 class="resume-title">Extra Curricular Activities</h3>
+            <h3 class="resume-title">Education</h3>
 
-<div class="resume-item">
-              <h4>Student of the Year</h4>
-              <h5>2017</h5>
-              <p>Ujjain Public School</em></p>
-           
+            <div class="resume-item">
+              <h4>B.Tech, Computer Science</h4>
+              <h5>Jul 2017 — Jun 2021</h5>
+              <p><em>Shri Vaishnav Vidyapeeth Vishwavidyalaya, Indore (M.P.)</em></p>
+              <p>CGPA 9.752 — Gold Medal from MP Governor Mangubhai C. Patel. Coursework in Software Engineering, DBMS, Operating Systems, Data Structures, and Web Development.</p>
             </div>
 
             <div class="resume-item">
-              <h4>Photography Club Member</h4>
-              <h5> Dec 2017</h5>
-              <p><em>Amogh Photography Club </em></p>
-       
+              <h4>Higher Secondary</h4>
+              <h5>Apr 2016 — Apr 2017</h5>
+              <p><em>Ujjain Public School, Ujjain (M.P.)</em></p>
+              <p>Percentage 90.80 — Best Student of the Year; meritorious student of MP.</p>
+            </div>
+
+            <h3 class="resume-title">Achievements</h3>
+            <div class="resume-item">
+              <ul>
+                <li>Gold Medalist — best student of batch 2017–2021.</li>
+                <li>Player of the Tournament in Table Tennis at QAPL.</li>
+                <li>Member of Amogh Photography and Microsoft Campus Club; organized VoidHacks, Spandan, and Spardha.</li>
+                <li>Participated in Robotics Competition, IIT Bombay (eYIC &amp; eYRC).</li>
+                <li>TCS Campus Ambassador; Medha Innovation &amp; Development training.</li>
+              </ul>
+            </div>
+
+            <h3 class="resume-title">Earlier Internships &amp; Courses</h3>
+            <div class="resume-item">
+              <h4>Front-end Developer Intern</h4>
+              <h5>July 2020 — Aug 2020</h5>
+              <p><em>Digital Projekt</em></p>
+              <ul><li>Worked on React.js projects and collaborative delivery practices.</li></ul>
             </div>
             <div class="resume-item">
-              <h4>Microsoft Campus Club Member</h4>
-              <h5>Jan 2018</h5>
-              <p><em>Microsoft Campus Club (MCC)</em></p>
-           
+              <h4>Data Science using Python</h4>
+              <h5>July 2020 — Aug 2020</h5>
+              <p><em>WebTek Labs Pvt. Ltd.</em></p>
+              <ul><li>Data analytics, prediction, and visualization foundations.</li></ul>
             </div>
-
-<div class="resume-item">
-              <h4>Hackathon Core team Member</h4>
-              <h5>Dec 2019</h5>
-              <p><em>VoidHacks()</em></p>
-           
+            <div class="resume-item">
+              <h4>Online Courses</h4>
+              <p><em>NPTEL / Coursera</em></p>
+              <ul>
+                <li>The Joy of Computing using Python (NPTEL)</li>
+                <li>Using Databases with Python (Coursera)</li>
+                <li>Python Data Structures (Coursera)</li>
+                <li>Programming for Everybody — Getting Started with Python (Coursera)</li>
+              </ul>
             </div>
-
-
-<div class="resume-item">
-              <h4>Robotics Competition</h4>
-              <h5>2019</h5>
-              <p>IIT Bombay (eYIC & eYRC)</em></p>
-           
-            </div>
-
-
-<div class="resume-item">
-              <h4>Comprehensive Training</h4>
-              <h5>Jan 2020</h5>
-              <p>Medha Innovation And Development (MID)</em></p>
-           
-            </div>
-
-
-<div class="resume-item">
-              <h4>TCS Campus Ambassador</h4>
-              <h5>Feb 2020 - Present</h5>
-              <p>TATA Consultansy Service</em></p>
-           
-            </div>
-
-
-
-<h3 class="resume-title">Online Courses</h3>
-            
-          
-
-<div class="resume-item">
-              <h4>The joy of computing using python</h4>
-
-              <p><em>NPTEL</em></p>
-              <h4>Using Databases with Python</h4>
-
-              <p><em>Coursera</em></p>             
- <h4>Python Data Structures –</h4>
-
-              <p><em>Coursera</em></p>
-              <h4>Programming for Everybody (Getting Started with Python)</h4>
-
-              <p><em>Coursera</em></p>
-              
-            </div>
-
 
           </div>
-
-
-
-
-
-          </div>
-
-
         </div>
-<div class="text-center"><a href= "https://drive.google.com/file/d/1K0PHNEnjwxH3tRwOaz8521lkfPzjBSqx/view?usp=sharing"> <button type="submit" class="btn btn-primary">Resume</button></a></div>
-      </div>
-    </section><!-- End Resume Section -->
 
-    <!-- ======= Portfolio Section ======= -->
+        <div class="text-center mt-3">
+          <a href="https://www.linkedin.com/in/simran-shah-1a937b168/" target="_blank" rel="noopener">
+            <button type="button" class="btn btn-primary">View LinkedIn</button>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <section id="portfolio" class="portfolio section-bg">
       <div class="container">
 
         <div class="section-title">
           <h2>Projects</h2>
-          <p>Every project has challenges, and every project has its rewards.</p>
+          <p>Production systems at Net Zero Insights, plus selected earlier work. More detail than the one-page resume.</p>
         </div>
 
-        <div class="row" data-aos="fade-up">
-          <div class="col-lg-12 d-flex justify-content-center">
-            <ul id="portfolio-flters">
-              <li data-filter="*" class="filter-active">All</li>
-              <li data-filter=".filter-app">App</li>
-             <!-- <li data-filter=".filter-card">Card</li>  -->
-              <li data-filter=".filter-web">Web</li>
-            </ul>
+        <div class="row gy-4">
+
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="project-card">
+              <h4>Profile Export API</h4>
+              <div class="meta">2024 — Present · Python, Flask, CherryPy, AWS ECS, Azure SQL Server, Azure PostgreSQL</div>
+              <ul>
+                <li>REST APIs that generate company and investor profile exports as DOCX/PDF for the Net Zero Insights platform (login, organisation, investor endpoints).</li>
+                <li>Migrated export queries from SQL Server to PostgreSQL with dual-DB compatibility during cutover.</li>
+                <li>Hosted and operated the service on AWS ECS for scalable delivery of customer-facing exports.</li>
+              </ul>
+            </div>
           </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card">
+              <h4>Pathways Data Platform</h4>
+              <div class="meta">2024 — Present · Python, Azure SQL Server, Azure PostgreSQL, AWS EC2, SQL</div>
+              <ul>
+                <li>Pipelines for technology progression, financial/TRL stage aggregation, and benchmarking tooltips used in climate-pathway analytics.</li>
+                <li>Production jobs on dedicated Pathway EC2 VMs for both SQL and PostgreSQL variants.</li>
+                <li>Stage validation and scheduled cutovers as Pathways moved toward PostgreSQL as the live source.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="project-card">
+              <h4>SQL Server → PostgreSQL CDC &amp; Platform Migration</h4>
+              <div class="meta">2025 — Present · Python, CDC mapping, Azure SQL Server, Azure PostgreSQL, AWS EC2</div>
+              <ul>
+                <li>CDC routines syncing core platform tables — companies, investors, deals, commercial/infra entities and related mappings — into Azure PostgreSQL.</li>
+                <li>Stage-first migration of daily routines: schema/query rewrites, identity sequence fixes, CDC enable/disable cutovers.</li>
+                <li>Prod vs stage parity checks across Daily-Routines VMs to keep platform data consistent during dual-write / cutover periods.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card">
+              <h4>Company &amp; Investor Data Pipelines</h4>
+              <div class="meta">2023 — Present · Python, pandas, Apify, Apollo, Azure SQL Server, PostgreSQL, AWS EC2</div>
+              <ul>
+                <li>ETL for company/investor acquisition and enrichment from web sources and third-party APIs.</li>
+                <li>Pre-acquisition checks, adhoc runs for newly added organisations, and data-cleaning steps before platform load.</li>
+                <li>Feeds aggregation, taxonomy, and visibility workflows that power the Net Zero Insights product.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="project-card">
+              <h4>Aggregation &amp; Daily Routines Platform</h4>
+              <div class="meta">2023 — Present · Python, SQL, PostgreSQL, Google Sheets API, Airtable, AWS EC2, cron</div>
+              <ul>
+                <li>Scheduled pipelines for company/investor aggregations, funding-round stats, commercial &amp; infrastructure deal upload/enrichment.</li>
+                <li>Data-quality checks and daily operational recaps across 80+ routines on Ubuntu EC2 workers.</li>
+                <li>Analyst spreadsheet / Airtable automation with production alerting for failed runs.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card">
+              <h4>Taxonomy APIs</h4>
+              <div class="meta">2024 — Present · Python, Flask, CherryPy, Azure SQL Server, Azure PostgreSQL</div>
+              <ul>
+                <li>SQL and PostgreSQL Taxonomy APIs for tag hierarchy operations.</li>
+                <li>Bulk upload/download and chart/overview refresh used by internal data and product workflows.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="project-card">
+              <h4>DAPI — DATA API</h4>
+              <div class="meta">Dec 2021 — Present · Python, Flask, PySpark, Kibana, MySQL · Quantile Analytics</div>
+              <ul>
+                <li>API functions for market-data use cases: single data points, historical time series, and datasets (SDS/SDH/SDL) similar to Bloomberg-style access patterns.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="50">
+            <div class="project-card">
+              <h4>Earlier / Academic Projects</h4>
+              <div class="meta">Web &amp; campus work</div>
+              <ul>
+                <li><strong>Data Structure Visualizer</strong> — animated visualizations for array, stack, queue, list, tree (<a href="Data Structure Visualizer.html">details</a>).</li>
+                <li><strong>Technavv</strong> — engineering notes / sample papers site (<a href="Technavv.html">details</a>).</li>
+                <li><strong>TechTalks</strong> — chat app prototype (<a href="Techtalks.html">details</a>).</li>
+                <li><strong>Inventory Module</strong> — CRUD inventory management (<a href="Inventory Module.html">details</a>).</li>
+              </ul>
+            </div>
+          </div>
+
         </div>
-
-        <div class="row portfolio-container" data-aos="fade-up" data-aos-delay="100">
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-             <!-- <img src="assets/img/portfolio/Tmchat.mp4.jpg" class="img-fluid" alt=""> -->
-<video width="500" height="300" autoplay="autoplay" muted="muted" loop="loop">
-    <source src="assets/img/portfolio/Tmchat.mp4" type="video/mp4">
-  </video>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/Tmchat.mp4" data-gallery="portfolioGallery" class="portfolio-lightbox" title="<b>TechTalks</b> - TechTalks Application is a prototype of a chat application with various features like chatting with friends, friend request sending and accepting, edit profile etc."><i class="bx bx-plus"></i></a>
-                <a href="TechTalks.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/technavv.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/technavv.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="<b>Technavv</b> - Technavv is an Educational website in which we provide all engineering notes to
-students with sample papers and books. For more details visithttp://www.technavv.com/"><i class="bx bx-plus"></i></a>
-                <a href="Technavv.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-             <!-- <img src="assets/img/portfolio/Bst.mp4" class="img-fluid" alt=""> -->
-<video width="500" height="300" autoplay="autoplay" muted="muted" loop="loop">
-    <source src="assets/img/portfolio/Bst.mp4" type="video/mp4">
-  </video>
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/Bst.mp4" data-gallery="portfolioGallery" class="portfolio-lightbox" title="<b>Data Structure Visualizer</b> - It provides visualization for the widely used data structures like array, stack,
- queue, list, tree and provides animation of common operations such as
- inserting and deleting elements.
-"><i class="bx bx-plus"></i></a>
-                <a href="Data Structure Visualizer.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-<!--
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-4.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-4.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 2"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
--->
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/inventry.PNG" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/inventry.PNG" data-gallery="portfolioGallery" class="portfolio-lightbox" title="<b>Inventory Module</b> - Inventory module is a module for storing the list of inventory items and performing
- CRUD operations on them."><i class="bx bx-plus"></i></a>
-                <a href="Inventory Module.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
-          <div class="col-lg-4 col-md-6 portfolio-item filter-app">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/J2EE.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/J2EE.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="<b >Web Services </b>- This is just a web services application with these functionalities<br> 1. To generate subtitles for their video and audio file just in some minutes.
-2. To convert their MYSQL database to excel files.
-3. To convert the contents of any URL to PDF."><i class="bx bx-plus"></i></a>
-                <a href="Web Services.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-<!--
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-7.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-7.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 1"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
--->
-
-
-
-
-
-
-<!--
-          <div class="col-lg-4 col-md-6 portfolio-item filter-card">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/portfolio-8.jpg" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/portfolio-8.jpg" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Card 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
-
--->
-<!--
-          <div class="col-lg-4 col-md-6 portfolio-item filter-web">
-            <div class="portfolio-wrap">
-              <img src="assets/img/portfolio/technavv.png" class="img-fluid" alt="">
-              <div class="portfolio-links">
-                <a href="assets/img/portfolio/technavv.png" data-gallery="portfolioGallery" class="portfolio-lightbox" title="Web 3"><i class="bx bx-plus"></i></a>
-                <a href="portfolio-details.html" title="More Details"><i class="bx bx-link"></i></a>
-              </div>
-            </div>
-          </div>
--->
-        </div>
-
       </div>
-    </section><!-- End Portfolio Section -->
-<!-- ======= Services Section ======= -->
-<!--     <section id="services" class="services">
-      <div class="container">
+    </section>
 
-        <div class="section-title">
-          <h2>Services</h2>
-          <p>Magnam dolores commodi suscipit. Necessitatibus eius consequatur ex aliquid fuga eum quidem. Sit sint consectetur velit. Quisquam quos quisquam cupiditate. Et nemo qui impedit suscipit alias ea. Quia fugiat sit in iste officiis commodi quidem hic quas.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
-            <div class="icon"><i class="bi bi-briefcase"></i></div>
-            <h4 class="title"><a href="">Lorem Ipsum</a></h4>
-            <p class="description">Voluptatum deleniti atque corrupti quos dolores et quas molestias excepturi sint occaecati cupiditate non provident</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="100">
-            <div class="icon"><i class="bi bi-card-checklist"></i></div>
-            <h4 class="title"><a href="">Dolor Sitema</a></h4>
-            <p class="description">Minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat tarad limino ata</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="200">
-            <div class="icon"><i class="bi bi-bar-chart"></i></div>
-            <h4 class="title"><a href="">Sed ut perspiciatis</a></h4>
-            <p class="description">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="300">
-            <div class="icon"><i class="bi bi-binoculars"></i></div>
-            <h4 class="title"><a href="">Magni Dolores</a></h4>
-            <p class="description">Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="400">
-            <div class="icon"><i class="bi bi-brightness-high"></i></div>
-            <h4 class="title"><a href="">Nemo Enim</a></h4>
-            <p class="description">At vero eos et accusamus et iusto odio dignissimos ducimus qui blanditiis praesentium voluptatum deleniti atque</p>
-          </div>
-          <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up" data-aos-delay="500">
-            <div class="icon"><i class="bi bi-calendar4-week"></i></div>
-            <h4 class="title"><a href="">Eiusmod Tempor</a></h4>
-            <p class="description">Et harum quidem rerum facilis est et expedita distinctio. Nam libero tempore, cum soluta nobis est eligendi</p>
-          </div>
-        </div>
-
-      </div>
-    </section>-->
-<!-- End Services Section --> 
-
-    <!-- ======= Testimonials Section ======= -->
- <section id="blogs" class="testimonials section-bg">
-  
-	<div class="container">
-        <div class="section-title">
-          <h2>Blogs</h2>
-          <p>“Anyone can start a blog, but the real test is getting readers.” <br>
-<b>Coming Soon</b></p>
-        </div>
-
-        <div class="testimonials-slider swiper-container" data-aos="fade-up" data-aos-delay="100">
-          <div class="swiper-wrapper">
-
-            <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-Blogging is a beautiful skill to express your feelings & emotions to the right people out there.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-1.jpg" class="testimonial-img" alt="">
-                <h3>Simran Keswani</h3>
-                <h4>Software Engineer</h4>
-              </div>
-            </div> 
-<!-- End testimonial item -->
-
-           <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="100">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  I blog because I have something to say  <br> Coming Soon 
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-2.jpg" class="testimonial-img" alt="">
-                <h3>Simran Keswani</h3>
-                <h4>Web Developer</h4>
-              </div>
-            </div> 
-<!-- End testimonial item -->
-
-         <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="200">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                 Anyone can write a blog, but the main winner is the one who reaches out to the maximum readers.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-3.jpg" class="testimonial-img" alt="">
-                <h3>Simran Keswani</h3>
-                <h4>Quantitative Developer</h4>
-              </div>
-            </div>
-<!-- End testimonial item -->
-
-          <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="300">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  Writing is thinking out loud. Blogging is thinking out loud where other folks think back.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-4.jpg" class="testimonial-img" alt="">
-                <h3>Simran Keswani</h3>
-                <h4>Freelancer</h4>
-              </div>
-            </div>
-<!-- End testimonial item -->
-
-        <div class="swiper-slide">
-              <div class="testimonial-item" data-aos="fade-up" data-aos-delay="400">
-                <p>
-                  <i class="bx bxs-quote-alt-left quote-icon-left"></i>
-                  If you believe in yourself, anything is possible.
-                  <i class="bx bxs-quote-alt-right quote-icon-right"></i>
-                </p>
-                <img src="assets/img/testimonials/testimonials-5.jpg" class="testimonial-img" alt="">
-                <h3>Simran Keswani</h3>
-                <h4>Blogger</h4>
-              </div>
-            </div> 
-<!-- End testimonial item -->
-
-         </div>
-          <div class="swiper-pagination"></div>
-        </div>
-
-      </div>
-    </section>  
-<!-- End Testimonials Section -->
-
-    <!-- ======= Contact Section ======= -->
     <section id="contact" class="contact">
       <div class="container">
 
         <div class="section-title">
           <h2>Contact</h2>
-          <p>“Don’t be a stranger, just contact me.”</p>
+          <p>Open to data engineering conversations — happy to connect.</p>
         </div>
 
         <div class="row" data-aos="fade-in">
@@ -729,24 +434,33 @@ Blogging is a beautiful skill to express your feelings & emotions to the right p
               <div class="address">
                 <i class="bi bi-geo-alt"></i>
                 <h4>Location:</h4>
-                <p>72/2 Shubham Parisar, Ujjain(M.P.)</p>
+                <p>Indore / Ujjain, Madhya Pradesh, India</p>
               </div>
 
               <div class="email">
                 <i class="bi bi-envelope"></i>
                 <h4>Email:</h4>
-                <p>keswanisimran200897@gmail.com</p>
+                <p><a href="mailto:keswanisimran200897@gmail.com">keswanisimran200897@gmail.com</a></p>
               </div>
 
               <div class="phone">
                 <i class="bi bi-phone"></i>
                 <h4>Call:</h4>
-                <p>8103086200</p>
+                <p>+91 8103086200</p>
               </div>
 
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3668.0241294815296!2d75.78065931535586!3d23.169319416640732!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x396375aaf011f27f%3A0xc803fbe4e2f65e94!2sShubham%20Parisar%20Street%20No.%201!5e0!3m2!1sen!2sbg!4v1617965169916!5m2!1sen!2sbg" width="400" height="400" style="border:0;" id="map" allowfullscreen="" loading="lazy"></iframe>
-            </div>
+              <div class="email">
+                <i class="bi bi-linkedin"></i>
+                <h4>LinkedIn:</h4>
+                <p><a href="https://www.linkedin.com/in/simran-shah-1a937b168/" target="_blank" rel="noopener">linkedin.com/in/simran-shah-1a937b168</a></p>
+              </div>
 
+              <div class="email">
+                <i class="bi bi-github"></i>
+                <h4>GitHub / Portfolio:</h4>
+                <p><a href="https://simranshah25.github.io/" target="_blank" rel="noopener">simranshah25.github.io</a></p>
+              </div>
+            </div>
           </div>
 
           <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
@@ -757,17 +471,17 @@ Blogging is a beautiful skill to express your feelings & emotions to the right p
                   <input type="text" name="name" class="form-control" id="name" required>
                 </div>
                 <div class="form-group col-md-6">
-                  <label for="name">Your Email</label>
+                  <label for="email">Your Email</label>
                   <input type="email" class="form-control" name="email" id="email" required>
                 </div>
               </div>
               <div class="form-group">
-                <label for="name">Subject</label>
+                <label for="subject">Subject</label>
                 <input type="text" class="form-control" name="subject" id="subject" required>
               </div>
               <div class="form-group">
-                <label for="name">Message</label>
-                <textarea class="form-control" name="message" rows="10" required></textarea>
+                <label for="message">Message</label>
+                <textarea class="form-control" name="message" id="message" rows="10" required></textarea>
               </div>
               <div class="my-3">
                 <div class="loading">Loading</div>
@@ -781,29 +495,21 @@ Blogging is a beautiful skill to express your feelings & emotions to the right p
         </div>
 
       </div>
-    </section><!-- End Contact Section -->
+    </section>
 
-  </main><!-- End #main -->
+  </main>
 
-  <!-- ======= Footer ======= -->
   <footer id="footer">
     <div class="container">
       <div class="copyright">
-        &copy; Copyright <strong><span>Simran_Keswani</span></strong>
+        &copy; Copyright <strong><span>Simran Shah</span></strong>
       </div>
-      <div class="credits">
-        <!-- All the links in the footer should remain intact. -->
-        <!-- You can delete the links only if you purchased the pro version. -->
-        <!-- Licensing information: https://bootstrapmade.com/license/ -->
-        <!-- Purchase the pro version with working PHP/AJAX contact form: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/ -->
-        
-      </div>
+      <div class="credits"></div>
     </div>
-  </footer><!-- End  Footer -->
+  </footer>
 
   <a href="#" class="back-to-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
 
-  <!-- Vendor JS Files -->
   <script src="assets/vendor/aos/aos.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
   <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
@@ -813,8 +519,6 @@ Blogging is a beautiful skill to express your feelings & emotions to the right p
   <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="assets/vendor/typed.js/typed.min.js"></script>
   <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-
-  <!-- Template Main JS File -->
   <script src="assets/js/main.js"></script>
 
 </body>
