@@ -92,8 +92,9 @@
           <h2>About</h2>
           <p>
             Mid-Level Data Engineer at <strong>Net Zero Insights</strong> (Portugal), building and operating climate-tech data platforms —
-            company/investor pipelines, CDC-based SQL Server → PostgreSQL migration, Pathways analytics, Profile Export &amp; Taxonomy APIs,
-            80+ scheduled production routines on AWS EC2, and Agentic AI (Cursor) systems that monitor and summarize the data system.
+            company/investor pipelines, CDC-based SQL Server → PostgreSQL migration (roughly $400/mo → $20/mo, ~95% infra savings), Pathways analytics,
+            Profile Export &amp; Taxonomy APIs, 80+ scheduled routines on AWS EC2 (nightly batch ~14h → ~1h), and Agentic AI (Cursor) with MCP diagnostics
+            that monitor and summarize the data system.
           </p>
         </div>
 
@@ -104,7 +105,7 @@
           <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
             <h3>Mid-Level Data Engineer | SDE-II</h3>
             <p class="fst-italic">
-              Focused on reliable ETL/ELT, dual-database cutovers, REST data services, production automation, and Agentic AI (Cursor) for platform monitoring and chat-based ops.
+              Focused on reliable ETL/ELT, dual-database cutovers, measurable cost and runtime wins, REST data services, production automation, and Agentic AI (Cursor) with MCP tooling for platform monitoring and chat-based ops.
             </p>
             <div class="row">
               <div class="col-lg-6">
@@ -161,7 +162,7 @@
               <span>AWS EC2</span><span>AWS ECS</span><span>Docker</span><span>Linux / cron</span><span>Azure Blob</span>
               <span>Flask</span><span>CherryPy</span><span>REST APIs</span><span>Google Sheets API</span>
               <span>Airtable</span><span>Apollo</span><span>Apify</span><span>Bitbucket / Git</span>
-              <span>Agentic AI</span><span>Cursor</span><span>AI Chat Integration</span>
+              <span>Agentic AI</span><span>Cursor</span><span>MCP</span><span>AI Chat Integration</span>
               <span>Azure Data Studio</span><span>JIRA</span>
             </div>
 
@@ -211,10 +212,10 @@
               <h5>Oct 2023 — Present</h5>
               <p><em>Net Zero Insights — Portugal</em></p>
               <ul>
-                <li>Built and deployed an Agentic AI system (Cursor) on an AWS EC2 VM that monitors the data platform like an on-call engineer — checking pipelines/routines, summarizing system health, and surfacing issues; integrated AI into internal chat for faster operational answers.</li>
-                <li>Led migration of production data workloads from Azure SQL Server to Azure PostgreSQL, including CDC sync, schema/query rewrites, stage validation, and cron cutovers across AWS EC2 Ubuntu VMs.</li>
-                <li>Owned and maintained 80+ Python scheduled routines and pipelines for company/investor acquisition, aggregation, commercial &amp; infrastructure deal processing, data quality checks, and daily operational recaps.</li>
-                <li>Built ETL/ELT pipelines that ingest and enrich climate-tech company and investor data from web sources and third-party APIs (LinkedIn, Apollo, PitchBook, Apify) into SQL Server and PostgreSQL.</li>
+                <li>Built and deployed an Agentic AI system (Cursor) on an AWS EC2 VM that monitors the data platform like an on-call engineer — checking pipelines/routines, summarizing system health, and surfacing issues; introduced MCP-based diagnostic tooling connected to PostgreSQL and SQL Server to cut manual reconciliation; integrated AI into internal chat for faster operational answers.</li>
+                <li>Led migration of production data workloads from Azure SQL Server to Azure PostgreSQL (CDC sync, schema/query rewrites, stage validation, cron cutovers on AWS EC2), bringing the monthly database bill down from roughly $400 to $20 (~95% infra cost saving).</li>
+                <li>Owned and maintained 80+ Python scheduled routines and pipelines for company/investor acquisition, aggregation, commercial &amp; infrastructure deal processing, data quality checks, and daily operational recaps; compressed the full nightly batch from about 14 hours to roughly 1 hour.</li>
+                <li>Built ETL/ELT pipelines that ingest and enrich climate-tech company and investor data from web sources and third-party APIs (LinkedIn, Apollo, PitchBook, Apify) into SQL Server and PostgreSQL; re-tuned a web-scraping pipeline from 7–8 minutes to about 30 seconds per run.</li>
                 <li>Designed REST services (Flask/CherryPy) for Profile Export (company/investor PDF/DOCX) and Taxonomy APIs, hosted on AWS ECS and backed by SQL Server and PostgreSQL.</li>
                 <li>Developed Pathways pipelines (technology progression, financial/TRL stage aggregation, benchmarking) and operated SQL/PostgreSQL production jobs on dedicated EC2 VMs.</li>
                 <li>Implemented climate-impact / carbon-related scoring inputs using stage, taxonomy/tags, geography, and emissions-related factors.</li>
@@ -328,11 +329,11 @@
           <div class="col-lg-6" data-aos="fade-up">
             <div class="project-card">
               <h4>Agentic AI Data-System Monitoring (Cursor)</h4>
-              <div class="meta">2025 — Present · Agentic AI, Cursor, Python, AWS EC2, Linux, chat integrations</div>
+              <div class="meta">2025 — Present · Agentic AI, Cursor, MCP, Python, AWS EC2, Linux, chat integrations</div>
               <ul>
                 <li>Developed and deployed an Agentic AI system with Cursor on an AWS EC2 VM to watch the data platform continuously — checking routines/pipelines, summarizing system status, and highlighting failures like a human operator.</li>
-                <li>Integrated AI into internal chat so the team can ask operational questions and get concise summaries of the data system without manual log diving.</li>
-                <li>Used the agentic workflows to automate / customize recurring monitoring and investigation across the broader data stack.</li>
+                <li>Introduced MCP-based diagnostic tooling wired to PostgreSQL and SQL Server, reducing manual reconciliation; integrated AI into internal chat for operational summaries without log diving.</li>
+                <li>Used agentic workflows to automate / customize recurring monitoring and investigation across the broader data stack.</li>
               </ul>
             </div>
           </div>
@@ -366,7 +367,7 @@
               <h4>SQL Server → PostgreSQL CDC &amp; Platform Migration</h4>
               <div class="meta">2025 — Present · Python, CDC mapping, Azure SQL Server, Azure PostgreSQL, AWS EC2</div>
               <ul>
-                <li>CDC routines syncing core platform tables — companies, investors, deals, commercial/infra entities and related mappings — into Azure PostgreSQL.</li>
+                <li>CDC routines syncing core platform tables — companies, investors, deals, commercial/infra entities and related mappings — into Azure PostgreSQL; cut recurring database spend by roughly 95% (about $400/month to $20/month).</li>
                 <li>Stage-first migration of daily routines: schema/query rewrites, identity sequence fixes, CDC enable/disable cutovers.</li>
                 <li>Prod vs stage parity checks across Daily-Routines VMs to keep platform data consistent during dual-write / cutover periods.</li>
               </ul>
@@ -378,7 +379,7 @@
               <h4>Company &amp; Investor Data Pipelines</h4>
               <div class="meta">2023 — Present · Python, pandas, Apify, Apollo, Azure SQL Server, PostgreSQL, AWS EC2</div>
               <ul>
-                <li>ETL for company/investor acquisition and enrichment from web sources and third-party APIs.</li>
+                <li>ETL for company/investor acquisition and enrichment from web sources and third-party APIs; re-tuned a web-scraping pipeline from 7–8 minutes to about 30 seconds per run.</li>
                 <li>Pre-acquisition checks, adhoc runs for newly added organisations, and data-cleaning steps before platform load.</li>
                 <li>Feeds aggregation, taxonomy, and visibility workflows that power the Net Zero Insights product.</li>
               </ul>
@@ -390,7 +391,7 @@
               <h4>Aggregation &amp; Daily Routines Platform</h4>
               <div class="meta">2023 — Present · Python, SQL, PostgreSQL, Google Sheets API, Airtable, AWS EC2, cron</div>
               <ul>
-                <li>Scheduled pipelines for company/investor aggregations, funding-round stats, commercial &amp; infrastructure deal upload/enrichment.</li>
+                <li>Scheduled pipelines for company/investor aggregations, funding-round stats, commercial &amp; infrastructure deal upload/enrichment; compressed the full nightly batch from about 14 hours to roughly 1 hour.</li>
                 <li>Data-quality checks and daily operational recaps across 80+ routines on Ubuntu EC2 workers.</li>
                 <li>Analyst spreadsheet / Airtable automation with production alerting for failed runs.</li>
               </ul>
